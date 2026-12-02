@@ -1,0 +1,38 @@
+﻿<Window x:Class="RPM11_RegVir.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:RPM11_RegVir"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Меню -->
+        <Menu Grid.Row="0">
+            <MenuItem Header="Выход" Click="Exit_Click"/>
+            <MenuItem Header="О программе" Click="Infa_Click"/>
+        </Menu>
+
+        <!-- Основное содержимое -->
+        <StackPanel Grid.Row="1" Margin="20">
+
+            <!-- ЗАДАЧА 1 -->
+            <Label Content="Задача 1: По краям 'a', между ними любое кол-во цифр" />
+            <TextBox x:Name="tbStroka1" Height="30" VerticalContentAlignment="Center" Margin="0,5,0,5" Text="a1a a22a a333a a4444a a55555a aba aca"/>
+            <Button Content="Найти (Задача 1)" Width="200" Height="30" Click="btnNajti1_Click" Margin="0,0,0,10"/>
+            <ListBox x:Name="lbRezultat1" Height="100" Margin="0,0,0,20"/>
+
+            <!-- ЗАДАЧА 2 -->
+            <Label Content="Задача 2: По краям 'a', между ними не 'e' и не 'x'" />
+            <TextBox x:Name="tbStroka2" Height="30" VerticalContentAlignment="Center" Margin="0,5,0,5" Text="aba aea aca aza axa a-a a#a"/>
+            <Button Content="Найти (Задача 2)" Width="200" Height="30" Click="btnNajti2_Click" Margin="0,0,0,10"/>
+            <ListBox x:Name="lbRezultat2" Height="100"/>
+
+        </StackPanel>
+    </Grid>
+</Window>
